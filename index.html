@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Jesicha</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <style>
+      html {
+        filter: grayscale(100%);
+      }
+      body {
+        font-family: 'Orbitron', sans-serif;
+        background-color: #fff; /* Latar belakang putih */
+        color: black; /* Teks hitam */
+      }
+      .glass {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgb(255, 255, 255);
+        border-radius: 20px;
+      }
+      .glow-text {
+        text-shadow: 0 0 10px rgba(255, 255, 255, 0.7);
+      }
+      .neon-button {
+        transition: all 0.3s ease;
+      }
+      .neon-button:hover {
+        box-shadow: 0 0 15px #00ffe5;
+        transform: scale(1.05);
+        background-color: #00ffe5;
+        color: #000;
+        filter: grayscale(0%);
+      }
+      .hover-letter span {
+        display: inline-block;
+        transition: transform 0.3s ease;
+      }
+      .hover-letter span:hover {
+        transform: translateY(-6px) scale(1.1);
+        color: #2dd4bf; /* teal-400 */
+        text-shadow: 0 0 8px rgba(45, 212, 191, 0.7);
+      }
+      
+      /* Menambahkan latar belakang gelap dengan transparansi */
+      .dark-background {
+        background: rgb(0, 0, 0); /* Transparansi gelap */
+      }
+      
+    </style>
+  </head>
+  <body class="min-h-screen flex flex-col items-center justify-center">
+
+    <!-- Navbar -->
+    <nav class="w-full fixed top-0 z-50 glass px-8 py-4 flex justify-between items-center shadow-lg">
+      <h1 class="text-2xl glow-text font-extrabold">Jesicha</h1>
+      <ul class="hidden md:flex space-x-6 text-sm tracking-widest uppercase">
+        <li><a href="#about" class="hover:text-teal-300 transition">About</a></li>
+        <li><a href="#skills" class="hover:text-teal-300 transition">Skills</a></li>
+        <li><a href="#projects" class="hover:text-teal-300 transition">Experience</a></li>
+        <li><a href="#contact" class="hover:text-teal-300 transition">Contact</a></li>
+      </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="h-screen w-full flex items-center justify-center text-center px-6">
+      <div class="glass p-10 max-w-3xl" data-aos="fade-up">
+        <h2 class="text-4xl md:text-6xl font-bold tracking-wide text-black hover-letter">
+<p>Jesicha Natasha Mashel</p>
+        </h2>
+        <p class="mt-4 text-lg tracking-wide text-gray-600">students of Pelita Harapan University</p>
+        <a href="#contact" class="mt-6 inline-block bg-teal-400 text-black font-bold py-2 px-6 rounded-full transition duration-300 ease-in-out hover:bg-teal-500 hover:scale-105 hover:shadow-lg">
+          Let's Connect
+        </a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="w-full py-20 px-6 md:px-20 dark-background">
+      <div class="glass p-8 md:p-12" data-aos="zoom-in">
+        <h3 class="text-3xl font-bold mb-4 text-white">About Me</h3>
+        <p class="text-lg text-white">Hi! I'm a passionate Information Systems student at UPH who’s into <span class="text-teal-300 font-semibold">UI/UX</span> and obsessed with <span class="text-teal-300 font-semibold">badminton</span>. I believe in combining creativity with logic to build meaningful designs.</p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="w-full py-20 px-6 md:px-20 dark-background">
+      <div class="glass p-8 md:p-12" data-aos="zoom-in">
+        <h3 class="text-3xl font-bold mb-4 text-white">Skills</h3>
+        <ul class="grid md:grid-cols-2 gap-4 text-lg text-white">
+          <li>🛠 Figma, HTML, CSS, JS</li>
+          <li>💡 Critical Thinking & Collaboration</li>
+          <li>📊 MySQL, PhpMyAdmin</li>
+          <li>🎨 UI/UX Design & Prototyping</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="w-full py-20 px-6 md:px-20 dark-background">
+      <div class="glass p-8 md:p-12" data-aos="zoom-in">
+        <h3 class="text-3xl font-bold mb-4 text-white">Experience</h3>
+        <ul class="space-y-2 text-lg text-white">
+          <li>🔥 Student Association of Information Systems – UPH</li>
+          <li>🔥 Head of Committee “Duduk Bersama 2025”</li>
+          <li>🔥 MPM (Student Representative Assembly) UPH</li>
+          <li><a href="https://linkedin.com/in/jesicha-natasha-mashel-a8095732b" class="underline text-teal-300 hover:text-white">More on LinkedIn →</a></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="w-full py-20 px-6 md:px-20">
+      <div class="glass p-8 md:p-12 text-center" data-aos="fade-up">
+        <h3 class="text-3xl font-bold mb-4">Contact Me</h3>
+        <p class="mb-4 text-lg">Let's build something amazing ✨</p>
+        <div class="space-y-4 text-lg">
+          <p class="flex items-center justify-center gap-2">
+            📧 
+            <a href="mailto:tashavivoy@gmail.com" class="text-teal-300 underline">tashavivoy@gmail.com</a>
+          </p>
+
+          <p class="flex items-center justify-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-pink-500" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M7 2C4.243 2 2 4.243 2 7v10c0 2.757 2.243 5 5 5h10c2.757 0 5-2.243 5-5V7c0-2.757-2.243-5-5-5H7zm10 2c1.654 0 3 1.346 3 3v10c0 1.654-1.346 3-3 3H7c-1.654 0-3-1.346-3-3V7c0-1.654 1.346-3 3-3h10zM12 7a5 5 0 100 10 5 5 0 000-10zm0 2a3 3 0 110 6 3 3 0 010-6zm4.5-.5a1.5 1.5 0 100 3 1.5 1.5 0 000-3z"/>
+            </svg>
+            <a href="https://instagram.com/tashaamashel" class="text-teal-300 underline">@tashaamashel</a>
+          </p>
+
+          <p class="flex items-center justify-center gap-2">
+            💼 
+            <a href="https://linkedin.com/in/jesicha-natasha-mashel-a8095732b" class="text-teal-300 underline">LinkedIn Profile</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="py-6 text-center text-sm text-gray-400">
+      © 2025 Jesicha – Last Updated May 2025
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <script>AOS.init();</script>
+  </body>
+</html>
